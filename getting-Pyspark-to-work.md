@@ -21,3 +21,6 @@ And now we can, in **python**
 
 `from pyspark import SparkContext`
 
+And now you can just
+
+`sc = SparkContext(master='spark://192.168.56.1:7077', appName= 'jupNB')`

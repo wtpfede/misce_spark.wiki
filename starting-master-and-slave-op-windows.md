@@ -18,3 +18,5 @@ for the Slave(s), with the following args:
 * -c CORES, --cores CORES	Total CPU cores to allow Spark applications to use on the machine (default: all available); only on worker
 * -m MEM, --memory MEM	Total amount of memory to allow Spark applications to use on the machine, in a format like 1000M or 2G (default: your machine's total RAM minus 1 GB); only on worker
 * -d DIR, --work-dir DIR	Directory to use for scratch space and job output logs (default: SPARK_HOME/work); only on worker
+
+Check it worked as usual on http://localhost:8080/ (depending on where you run the master)

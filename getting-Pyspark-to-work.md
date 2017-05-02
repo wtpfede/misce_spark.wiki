@@ -23,4 +23,4 @@ And now we can, in **python**
 
 And now you can just
 
-`sc = SparkContext(master='spark://192.168.56.1:7077', appName= 'jupNB')`
+`sc = SparkContext(master='spark://URL:PORT', appName= 'yourName')`

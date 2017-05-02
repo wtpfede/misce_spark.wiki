@@ -20,3 +20,5 @@ for the Slave(s), with the following args:
 * -d DIR, --work-dir DIR	Directory to use for scratch space and job output logs (default: SPARK_HOME/work); only on worker
 
 Check it worked as usual on http://localhost:8080/ (depending on where you run the master)
+
+and run shell with `spark-shell -master spark://IP:PORT`

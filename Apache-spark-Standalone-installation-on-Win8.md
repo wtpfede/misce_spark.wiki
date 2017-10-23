@@ -8,7 +8,7 @@
 ### Install all
 
 ### Place
-1. Spark in %sparkfolder%
+1. Spark in %sparkfolder% **important: if the folder contains spaces, it won't work**
 2. Winutils in %winutilsfolder%\bin
 
 ### Edit env variables

@@ -1,4 +1,4 @@
-Open admin terminal and type:
+Open admin terminal and type :
 
 `cd %SPARK_HOME%`
 
